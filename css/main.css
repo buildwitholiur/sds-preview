@@ -1,0 +1,369 @@
+/* Default CSS Code */
+
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.oa-sds-body :focus * {
+  outline: 0;
+}
+
+.oa-sds-body .form-group {
+  margin-bottom: 0;
+}
+
+.oa-sds-body figure {
+  margin: 0;
+}
+
+.oa-sds-body p,
+.oa-sds-body li {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #212223;
+  letter-spacing: normal;
+  margin-bottom: 0 !important;
+}
+
+.oa-sds-body a {
+  text-decoration: none;
+  display: inline-block;
+  color: #000;
+}
+
+.oa-sds-body a:hover {
+  text-decoration: none;
+}
+
+.oa-sds-body a:focus {
+  color: #000;
+}
+
+.oa-sds-body .overflow {
+  overflow: hidden;
+}
+
+.oa-sds-body button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.oa-sds-body .h1,
+.oa-sds-body .h2,
+.oa-sds-body .h3,
+.oa-sds-body .h4,
+.oa-sds-body .h5,
+.oa-sds-body .h6,
+.oa-sds-body h1,
+.oa-sds-body h2,
+.oa-sds-body h3,
+.oa-sds-body h4,
+.oa-sds-body h5,
+.oa-sds-body h6 {
+  margin: 0;
+  padding: 0;
+  text-transform: none;
+  letter-spacing: normal;
+  line-height: 1.2;
+  font-weight: 700 !important;
+}
+
+.oa-sds-body ul {
+  margin: 0;
+  padding: 0;
+}
+
+.oa-sds-body li {
+  list-style-type: none !important;
+}
+
+.oa-sds-body img {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+}
+
+.oa-sds-body {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  background: #fff;
+  color: #212223;
+}
+
+.oa-sds-wrapper,
+.oa-sds-container {
+  max-width: 100%;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.oa-sds-container {
+  padding: 0 80px;
+}
+
+.oa-sds-font--40 {
+  font-size: 40px;
+}
+
+.oa-sds-font-bold {
+  font-weight: 700 !important;
+}
+
+.oa-sds-custom-btn {
+  font-size: 19px;
+  line-height: 24px;
+  background: #000;
+  color: #fff !important;
+  padding: 13px 21px;
+  text-transform: uppercase;
+  transition: all 0.2s ease-in-out;
+  -webkit-transition: all 0.2s ease-in-out;
+  -moz-transition: all 0.2s ease-in-out;
+  -ms-transition: all 0.2s ease-in-out;
+  -o-transition: all 0.2s ease-in-out;
+}
+
+.oa-sds-custom-btn:hover {
+  color: #000 !important;
+  background: #fff;
+}
+
+/* Default CSS Code */
+
+/* Hero Area */
+.oa-sds-hero {
+  background: url("../img/banner.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: right;
+  color: #fff;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2/0.35;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 0;
+}
+
+.oa-sds-hero__content h1,
+.oa-sds-hero__content p {
+  color: #fff !important;
+}
+
+.oa-sds-hero__content p {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 10px;
+}
+
+/* Hero Area */
+
+/* SDS Data Sheets */
+
+.oa-sds-data-area {
+  padding: 80px 0;
+}
+
+.oa-sds-data {
+  max-width: 900px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.oa-sds-data h2 {
+  color: #801423;
+  font-size: 30px;
+}
+
+.oa-sds-data__items {
+  margin-top: 50px;
+  padding-left: 60px;
+}
+
+.oa-sds-data__item {
+  margin-bottom: 50px;
+}
+
+.oa-sds-data__item:last-of-type {
+  margin-bottom: 0;
+}
+
+.oa-sds-data__item h3 {
+  font-size: 22px;
+}
+
+.oa-sds-data__item-desc {
+  padding-left: 20px;
+  margin-top: 20px;
+}
+
+.oa-sds-data__item-desc p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 500;
+  margin-bottom: 8px !important;
+}
+
+.oa-sds-data__item-desc p:last-of-type {
+  margin-bottom: 0 !important;
+}
+
+.oa-sds-data__item-desc p img {
+  width: 20px;
+  height: auto;
+  object-fit: contain;
+}
+
+.oa-sds-data__item-desc p span {
+  flex: 1;
+}
+
+.oa-sds-data__email {
+  text-decoration: underline !important;
+}
+
+.oa-sds-data__tel:hover {
+  text-decoration: underline !important;
+}
+
+.oa-sds-data__lists {
+  margin-top: 20px;
+  padding-left: 50px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.oa-sds-data__list {
+  flex: 1;
+}
+
+.oa-sds-data__list a {
+  display: block;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #801423;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.oa-sds-data__list a:hover {
+  text-decoration: underline;
+}
+
+.oa-sds-data__list a:last-of-type {
+  margin-bottom: 0;
+}
+
+/* SDS Data Sheets */
+
+.iframe-container {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* full viewport height */
+  overflow: hidden;
+}
+
+.iframe-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Responsive Code */
+
+@media (max-width: 1450.98px) {
+}
+
+@media (max-width: 1199.98px) {
+}
+
+@media (max-width: 991.98px) {
+  .oa-sds-container {
+    padding: 0 50px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .oa-sds-font--40 {
+    font-size: 30px;
+  }
+
+  .oa-sds-hero {
+    padding: 50px 0;
+  }
+
+  .oa-sds-container {
+    padding: 0 20px;
+  }
+
+  .oa-sds-data__lists {
+    flex-direction: column;
+  }
+
+  .oa-sds-data h2 {
+    font-size: 24px;
+  }
+
+  .oa-sds-data__items {
+    padding-left: 0;
+  }
+
+  .oa-sds-data__item h3 {
+    font-size: 20px;
+  }
+
+  .oa-sds-data__item-desc p {
+    font-size: 18px;
+  }
+
+  .oa-sds-data__lists {
+    gap: 8px;
+  }
+
+  .oa-sds-data-area {
+    padding: 60px 0;
+  }
+
+  .oa-sds-data__items {
+    margin-top: 30px;
+  }
+
+  .oa-sds-data__item {
+    margin-bottom: 40px;
+  }
+
+  .oa-sds-data__list a {
+    font-size: 18px;
+  }
+
+  .oa-sds-data__item-desc p {
+    align-items: flex-start;
+  }
+
+  .oa-sds-data__item-desc p img {
+    margin-top: 2px;
+  }
+}
