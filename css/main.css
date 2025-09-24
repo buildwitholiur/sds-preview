@@ -292,6 +292,14 @@
   border: 0;
 }
 
+.oa-become-a-distributor-inquiry__form-checkbox label {
+  height: min-content;
+}
+
+.oa-become-a-distributor-inquiry__form-checkbox {
+  align-items: inherit !important;
+}
+
 /* Responsive Code */
 
 @media (max-width: 1450.98px) {
